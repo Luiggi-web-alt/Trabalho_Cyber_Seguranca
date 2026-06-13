@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Proteja Seus Dados</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <h1 class="logo">Proteja Seus Dados</h1>
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="content.html">Privacidade</a>
+      <a href="content2.html">Seguranca e LGPD</a>
+      <a href="seguranca.html">Gerador de Senhas</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+      <button id="btn-theme" class="botao-icone" title="Trocar tema">
+        <span class="material-icons">dark_mode</span>
+      </button>
+      <button id="btn-a11y" class="botao-icone" title="Aumentar a fonte">
+        <span class="material-icons">accessibility_new</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="conteudo">
+    <h1>Contato</h1>
+    <p>
+      Tem alguma duvida ou sugestao sobre a cartilha? Preencha o formulario abaixo.
+    </p>
+
+    <!-- O envio e tratado pelo arquivo js/contato.js -->
+    <form id="form-contato">
+      <div class="campo">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome">
+      </div>
+
+      <div class="campo">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email">
+      </div>
+
+      <div class="campo">
+        <label for="assunto">Assunto</label>
+        <input type="text" id="assunto" name="assunto">
+      </div>
+
+      <div class="campo">
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+      </div>
+
+      <button class="botao" type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <footer class="rodape">
+    <p>2026 - Web Lab - ITEC - UPF</p>
+    <p>Cartilha de Seguranca da Informacao - Tema: Protecao de Dados</p>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/contato.js"></script>
+</body>
+</html>

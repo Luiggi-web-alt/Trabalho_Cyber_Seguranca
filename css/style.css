@@ -1,0 +1,295 @@
+/* ============================================================
+   style.css - Proteja Seus Dados
+   Folha de estilo simples (sem variaveis, sem grid, sem animacoes).
+   ============================================================ */
+
+/* ----- GERAL ----- */
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222222;
+}
+
+a {
+  color: #6a1b9a;
+}
+
+/* caixa central que segura o conteudo das paginas */
+.conteudo {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+}
+
+
+/* ----- CABECALHO ----- */
+.cabecalho {
+  background-color: #6a1b9a;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  margin: 0;
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 8px;
+  margin-right: 8px;
+  font-size: 15px;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+/* botoes de tema e de acessibilidade (ficam no menu) */
+.botao-icone {
+  background-color: #4a148c;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 8px;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+.botao-icone:hover {
+  background-color: #38006b;
+}
+
+.botao-icone .material-icons {
+  font-size: 20px;
+  vertical-align: middle;
+}
+
+
+/* ----- TITULOS E TEXTOS ----- */
+h2 {
+  color: #6a1b9a;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+li {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+
+/* ----- BOTOES ----- */
+.botao {
+  display: inline-block;
+  background-color: #6a1b9a;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-right: 8px;
+}
+
+.botao:hover {
+  background-color: #4a148c;
+}
+
+
+/* ----- CAIXAS (os "cards") -----
+   Ficam lado a lado usando display: inline-block. */
+.caixas {
+  text-align: center;
+}
+
+.caixa {
+  display: inline-block;
+  vertical-align: top;
+  text-align: left;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 20px;
+  margin: 10px;
+  width: 260px;
+}
+
+.caixa h3 {
+  color: #6a1b9a;
+  margin-top: 0;
+}
+
+
+/* ----- CAIXA DE AVISO / DESTAQUE ----- */
+.aviso {
+  background-color: #f3e5f5;
+  border-left: 5px solid #6a1b9a;
+  padding: 12px 16px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.aviso-atencao {
+  background-color: #fce4ec;
+  border-left: 5px solid #ad1457;
+}
+
+
+/* ----- GERADOR DE SENHAS ----- */
+.senha-mostra {
+  background-color: #222222;
+  color: #b388ff;
+  font-family: 'Courier New', monospace;
+  font-size: 22px;
+  padding: 18px;
+  border-radius: 6px;
+  word-break: break-all;
+}
+
+/* barra de forca: uma caixa cinza por fora e outra colorida por dentro */
+.barra-fora {
+  background-color: #dddddd;
+  height: 14px;
+  border-radius: 7px;
+  margin-top: 12px;
+}
+
+.barra-dentro {
+  background-color: #6a1b9a;
+  height: 14px;
+  width: 0;
+  border-radius: 7px;
+}
+
+.opcoes label {
+  display: inline-block;
+  margin-right: 18px;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+
+/* ----- SOBRE O GRUPO (integrantes) ----- */
+.integrante {
+  display: inline-block;
+  vertical-align: top;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 20px;
+  margin: 10px;
+  width: 200px;
+  text-align: center;
+}
+
+.integrante img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid #6a1b9a;
+}
+
+
+/* ----- FORMULARIO DE CONTATO ----- */
+.campo {
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+
+/* ----- RODAPE ----- */
+.rodape {
+  background-color: #6a1b9a;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.rodape p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+
+/* ============================================================
+   TEMA ESCURO
+   Quando o <body> recebe a classe "escuro", trocamos as cores.
+   Repetimos as regras uma por uma (jeito simples de fazer).
+   ============================================================ */
+body.escuro {
+  background-color: #1c1726;
+  color: #f0f0f0;
+}
+
+body.escuro .caixa,
+body.escuro .integrante {
+  background-color: #2a2435;
+  border-color: #4a3f5e;
+}
+
+body.escuro h2,
+body.escuro .caixa h3 {
+  color: #ce93d8;
+}
+
+body.escuro a {
+  color: #ce93d8;
+}
+
+body.escuro .aviso {
+  background-color: #2a2435;
+}
+
+body.escuro .campo input,
+body.escuro .campo textarea {
+  background-color: #2a2435;
+  color: #f0f0f0;
+  border-color: #4a3f5e;
+}
+
+
+/* ============================================================
+   ACESSIBILIDADE - TAMANHO DA FONTE
+   Quando o <body> recebe estas classes, o texto fica maior.
+   ============================================================ */
+body.fonte-grande p,
+body.fonte-grande li {
+  font-size: 20px;
+}
+
+body.fonte-maior p,
+body.fonte-maior li {
+  font-size: 24px;
+}

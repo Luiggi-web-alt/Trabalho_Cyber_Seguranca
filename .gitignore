@@ -1,0 +1,23 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependências
+node_modules/
+
+# Logs e temporários
+*.log
+*.tmp
+tmp/
+
+# Variáveis de ambiente / segredos
+.env
+.env.local
+*.key
